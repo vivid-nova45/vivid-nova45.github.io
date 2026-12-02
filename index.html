@@ -1,0 +1,1218 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>水母影视大全_水母影视官方平台_影视资源与水母影视创作者社区</title>
+<meta name="description" content="水母影视大全官方网站，聚合高清影视资源索引与原创内容社区，为影迷与创作者提供专业、正版、值得信赖的影视观看与创作平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1b2d'/%3E%3Cpath d='M32 12c9 0 16 7 16 16 0 8-5 13-8 18-2 4-5 6-8 6s-6-2-8-6c-3-5-8-10-8-18 0-9 7-16 16-16z' fill='%234ad2c9'/%3E%3Ccircle cx='26' cy='30' r='3' fill='%230f1b2d'/%3E%3Ccircle cx='38' cy='30' r='3' fill='%230f1b2d'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0d1626;
+  --bg-soft:#132035;
+  --panel:#17263d;
+  --panel-2:#1d2f4a;
+  --line:#27405f;
+  --txt:#e8f1f8;
+  --muted:#93a9c2;
+  --cyan:#4ad2c9;
+  --blue:#5b8def;
+  --amber:#ffb454;
+  --pink:#ff7aa2;
+  --radius:16px;
+  --shadow:0 14px 40px rgba(3,10,20,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--txt);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+section{scroll-margin-top:118px}
+
+/* ============ 吸顶公告 + 页头 ============ */
+.sticky-head{position:sticky;top:0;z-index:90}
+.notice{
+  background:linear-gradient(90deg,#123244,#1a3a52 40%,#123244);
+  border-bottom:1px solid var(--line);
+  font-size:13px;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;height:40px;overflow:hidden}
+.notice-badge{
+  flex:0 0 auto;background:var(--cyan);color:#08131f;font-weight:700;
+  font-size:11px;letter-spacing:.5px;padding:2px 9px;border-radius:20px;
+}
+.notice-track{flex:1;min-width:0;color:#c6dcec;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice-track b{color:var(--amber);font-weight:600}
+.notice-close{background:none;border:0;color:var(--muted);font-size:16px;padding:0 4px}
+header.site-head{
+  background:rgba(13,22,38,.94);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:22px;height:74px}
+.logo{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:radial-gradient(circle at 32% 28%,#5de5dc,#1f8f9c 70%);
+  display:grid;place-items:center;position:relative;overflow:hidden;
+}
+.logo-mark::before{
+  content:"";width:16px;height:20px;border-radius:50% 50% 46% 46%;
+  background:var(--bg);opacity:.85;
+}
+.logo-text{font-size:19px;font-weight:800;letter-spacing:.5px}
+.logo-text small{display:block;font-size:10px;color:var(--muted);font-weight:500;letter-spacing:2px;line-height:1.2}
+nav.main-nav{display:flex;gap:4px;flex:1;min-width:0}
+nav.main-nav a{
+  padding:8px 12px;border-radius:9px;font-size:14px;color:#c3d6e8;transition:.22s;white-space:nowrap;
+}
+nav.main-nav a:hover,nav.main-nav a.active{color:#08131f;background:var(--cyan)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{display:flex;align-items:center;background:var(--bg-soft);border:1px solid var(--line);border-radius:22px;padding:4px 6px 4px 14px;transition:.25s}
+.search-box:focus-within{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(74,210,201,.14)}
+.search-box input{background:none;border:0;outline:none;color:var(--txt);font-size:13px;width:150px}
+.search-box input::placeholder{color:#6d849c}
+.search-box button{
+  background:var(--cyan);border:0;color:#08131f;font-weight:700;font-size:13px;
+  padding:6px 13px;border-radius:18px;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;border:0;border-radius:26px;
+  padding:11px 24px;font-size:14px;font-weight:700;transition:.22s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--cyan),#43b8e8);color:#06121e;box-shadow:0 8px 22px rgba(74,210,201,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(74,210,201,.4)}
+.btn-ghost{background:transparent;border:1px solid var(--line);color:var(--txt)}
+.btn-ghost:hover{border-color:var(--cyan);color:var(--cyan)}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:9px;color:var(--txt);font-size:19px;width:40px;height:38px}
+
+/* ============ 首屏 4:6 大幅图文 ============ */
+.hero{padding:62px 0 58px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:auto -10% 40% auto;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(74,210,201,.16),transparent 66%);
+  filter:blur(10px);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:48px;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:2px;
+  color:var(--cyan);border:1px solid rgba(74,210,201,.4);border-radius:20px;padding:5px 14px;margin-bottom:20px;
+}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
+h1{font-size:clamp(34px,4.2vw,54px);line-height:1.16;letter-spacing:-.5px;font-weight:800}
+h1 em{font-style:normal;color:var(--cyan)}
+.hero-lead{margin:20px 0 6px;font-size:16px;color:#c2d6e6;max-width:30em}
+.hero-desc{font-size:14px;color:var(--muted);margin-top:14px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 30px}
+.hero-stats{display:flex;gap:34px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+.stat b{display:block;font-size:26px;color:var(--cyan);line-height:1.2;font-weight:800}
+.stat span{font-size:12px;color:var(--muted);letter-spacing:.5px}
+.hero-visual{position:relative}
+.hero-frame{
+  border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);aspect-ratio:16/11;position:relative;
+}
+.hero-frame img{width:100%;height:100%;object-fit:cover}
+.hero-tag{
+  position:absolute;left:16px;bottom:16px;background:rgba(6,17,29,.82);
+  backdrop-filter:blur(8px);border:1px solid rgba(74,210,201,.35);
+  border-radius:12px;padding:9px 15px;font-size:13px;display:flex;align-items:center;gap:9px;
+}
+.hero-tag .dot{width:7px;height:7px;border-radius:50%;background:#ff5d6c;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.hero-float{
+  position:absolute;right:-14px;top:-16px;background:var(--panel-2);
+  border:1px solid var(--line);border-radius:13px;padding:9px 15px;font-size:12px;
+  color:var(--amber);box-shadow:var(--shadow);
+}
+
+/* ============ 通用区块 ============ */
+.sec{padding:60px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:32px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(23px,2.7vw,31px);font-weight:800;letter-spacing:-.3px}
+.sec-head h2 span{color:var(--cyan)}
+.sec-head p{font-size:13.5px;color:var(--muted);margin-top:8px;max-width:56ch}
+.sec-link{font-size:13px;color:var(--cyan);border-bottom:1px dashed rgba(74,210,201,.5);padding-bottom:2px}
+.divider{height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+
+/* 焦点内容 3列卡 */
+.focus-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(74,210,201,.5);box-shadow:var(--shadow)}
+.card-thumb{aspect-ratio:16/9;overflow:hidden;position:relative}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.play-ic{
+  position:absolute;inset:0;margin:auto;width:46px;height:46px;border-radius:50%;
+  background:rgba(8,19,31,.72);border:1px solid rgba(255,255,255,.35);
+  display:grid;place-items:center;color:#fff;font-size:15px;
+}
+.card-body{padding:17px 18px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.tagline{display:flex;gap:7px;flex-wrap:wrap}
+.tag{font-size:11px;padding:2px 9px;border-radius:20px;background:rgba(74,210,201,.13);color:var(--cyan);border:1px solid rgba(74,210,201,.25)}
+.tag.amber{background:rgba(255,180,84,.12);color:var(--amber);border-color:rgba(255,180,84,.28)}
+.tag.pink{background:rgba(255,122,162,.12);color:var(--pink);border-color:rgba(255,122,162,.28)}
+.card h3{font-size:16px;line-height:1.48;font-weight:700}
+.card h3 a:hover{color:var(--cyan)}
+.card p{font-size:13px;color:var(--muted)}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:#7f97b0;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+.meta-item{display:flex;align-items:center;gap:4px}
+.act-btn{background:none;border:1px solid var(--line);border-radius:8px;color:var(--muted);font-size:12px;padding:3px 9px;transition:.2s}
+.act-btn:hover{border-color:var(--cyan);color:var(--cyan)}
+.act-btn.liked{background:rgba(255,180,84,.15);border-color:var(--amber);color:var(--amber)}
+.act-btn.saved{background:rgba(255,122,162,.15);border-color:var(--pink);color:var(--pink)}
+.act-row{display:flex;gap:7px;flex-wrap:wrap}
+
+/* 视频文字列表 */
+.vlist{display:flex;flex-direction:column;gap:2px}
+.vitem{
+  display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:16px;align-items:center;
+  padding:16px 14px;border-radius:12px;border-bottom:1px solid var(--line);transition:.22s;
+}
+.vitem:hover{background:var(--panel)}
+.vindex{font-size:20px;font-weight:800;color:#2f4a68;text-align:center;letter-spacing:-1px}
+.vitem:hover .vindex{color:var(--cyan)}
+.vmain h3{font-size:15.5px;font-weight:700;line-height:1.5}
+.vmain h3 a:hover{color:var(--cyan)}
+.vmain p{font-size:12.5px;color:var(--muted);margin-top:4px}
+.vmain .tagline{margin-top:7px}
+.vright{display:flex;flex-direction:column;align-items:flex-end;gap:7px;flex:0 0 auto}
+.vstat{font-size:11.5px;color:#7f97b0;display:flex;gap:11px;white-space:nowrap}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:24px}
+.topic-main{background:linear-gradient(150deg,#16293f,#122134);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.topic-main .tm-img{aspect-ratio:16/8;overflow:hidden}
+.topic-main .tm-img img{width:100%;height:100%;object-fit:cover}
+.topic-main .tm-body{padding:22px}
+.topic-main h3{font-size:21px;font-weight:800;margin-bottom:9px}
+.topic-main p{font-size:13.5px;color:#b3c8da}
+.status{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;color:#7ee7a8;margin-bottom:11px}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:#7ee7a8}
+.mini-list{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:9px}
+.mini-list li{font-size:13px;color:#c2d6e6;display:flex;gap:9px;align-items:baseline}
+.mini-list li::before{content:"▸";color:var(--cyan);font-size:11px}
+.topic-side{display:flex;flex-direction:column;gap:18px}
+.topic-side .card{padding:19px}
+.topic-side h3{font-size:16px;font-weight:700;margin-bottom:6px}
+.topic-side .status{margin-bottom:7px}
+
+/* 创作者矩阵 双列简介 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;display:flex;gap:16px;transition:.26s;
+}
+.author:hover{border-color:rgba(91,141,239,.55);transform:translateY(-3px)}
+.avatar{
+  flex:0 0 auto;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;
+  font-weight:800;font-size:21px;color:#07131f;
+}
+.a1{background:linear-gradient(135deg,#5de5dc,#3aa8c9)}
+.a2{background:linear-gradient(135deg,#ffb454,#f2795c)}
+.a3{background:linear-gradient(135deg,#9f8bff,#5b8def)}
+.a4{background:linear-gradient(135deg,#7ee7a8,#3fae7c)}
+.a5{background:linear-gradient(135deg,#ff7aa2,#d95f8c)}
+.a6{background:linear-gradient(135deg,#8fd0ff,#4a8fd6)}
+.ainfo{min-width:0;flex:1}
+.ainfo h3{font-size:16px;font-weight:700;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ainfo h3 small{font-size:11px;font-weight:500;color:var(--amber);border:1px solid rgba(255,180,84,.35);border-radius:10px;padding:0 7px}
+.afield{font-size:12px;color:var(--cyan);margin:3px 0 7px}
+.ainfo p{font-size:12.5px;color:var(--muted);line-height:1.7}
+.anum{display:flex;gap:16px;font-size:11.5px;color:#7f97b0;margin-top:9px}
+.anum b{color:#c6dcec;font-weight:700}
+.author-more{background:none;border:1px dashed var(--line);border-radius:8px;color:var(--muted);font-size:11.5px;padding:3px 9px;margin-top:10px}
+
+/* 评价 短评列表 */
+.eval-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.eval{
+  background:var(--bg-soft);border-left:3px solid var(--cyan);border-radius:0 12px 12px 0;
+  padding:16px 19px;
+}
+.eval:nth-child(3n) {border-left-color:var(--amber)}
+.eval:nth-child(3n+2){border-left-color:var(--blue)}
+.eval p{font-size:13.5px;color:#ccdeeb}
+.eval footer{margin-top:9px;font-size:11.5px;color:#7f97b0;display:flex;justify-content:space-between;gap:10px}
+.stars{color:var(--amber);letter-spacing:1px}
+
+/* 榜单 */
+.rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rank-col{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.rank-col h3{font-size:15.5px;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.rank-col h3 i{font-style:normal;font-size:10.5px;color:var(--cyan);border:1px solid rgba(74,210,201,.35);border-radius:10px;padding:0 7px;font-weight:500}
+.rank-col ol{list-style:none;display:flex;flex-direction:column;gap:11px}
+.rank-col li{display:flex;gap:11px;align-items:baseline;font-size:13px}
+.rk{font-weight:800;color:#2f4a68;width:20px;flex:0 0 auto}
+.rank-col li:nth-child(1) .rk{color:var(--amber)}
+.rank-col li:nth-child(2) .rk{color:#bfd6e8}
+.rank-col li:nth-child(3) .rk{color:#c98a5c}
+.rname{flex:1;min-width:0}
+.rname em{display:block;font-style:normal;font-size:11px;color:#7f97b0}
+.rval{font-size:11.5px;color:var(--cyan);white-space:nowrap}
+
+/* 图文索引 */
+.insight-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.insight{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.insight .in-img{aspect-ratio:16/9;overflow:hidden}
+.insight .in-img img{width:100%;height:100%;object-fit:cover}
+.insight .in-body{padding:16px 17px 18px}
+.insight h3{font-size:15px;font-weight:700;line-height:1.5;margin-bottom:7px}
+.insight p{font-size:12.5px;color:var(--muted)}
+
+/* 企业动态 */
+.news-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.news-item{display:grid;grid-template-columns:100px minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 4px;border-bottom:1px solid var(--line);font-size:14px;transition:.2s}
+.news-item:hover{background:var(--panel)}
+.news-date{font-size:12px;color:var(--cyan);letter-spacing:.5px}
+.news-item b{font-weight:600}
+.news-item small{font-size:11.5px;color:#7f97b0;white-space:nowrap}
+
+/* FAQ */
+.faq-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:0 18px;transition:.2s}
+details[open]{border-color:rgba(74,210,201,.45);background:var(--panel-2)}
+summary{cursor:pointer;padding:15px 0;font-size:14.5px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--cyan);font-size:19px;font-weight:400;transition:.2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{font-size:13.5px;color:var(--muted);padding:0 0 16px;line-height:1.8}
+
+/* 合作墙 */
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{
+  background:var(--bg-soft);border:1px solid var(--line);border-radius:12px;
+  padding:20px 14px;text-align:center;font-size:13.5px;font-weight:600;color:#b7cbdd;transition:.22s;
+}
+.partner span{display:block;font-size:11px;color:#6d849c;font-weight:400;margin-top:4px}
+.partner:hover{border-color:var(--cyan);color:var(--cyan)}
+
+/* 投稿条 */
+.cta-band{
+  background:linear-gradient(120deg,#123244,#17263d 55%,#1d2f4a);
+  border:1px solid var(--line);border-radius:22px;padding:36px 34px;
+  display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;
+}
+.cta-band h2{font-size:clamp(21px,2.4vw,27px);font-weight:800;margin-bottom:8px}
+.cta-band p{font-size:13.5px;color:var(--muted);max-width:52ch}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* 页脚 */
+footer.site-foot{background:#0a1220;border-top:1px solid var(--line);padding:48px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:30px}
+.foot-brand p{font-size:12.5px;color:var(--muted);margin-top:12px;max-width:34ch}
+.foot-col h4{font-size:13.5px;font-weight:700;margin-bottom:13px;color:#c6dcec}
+.foot-col a{display:block;font-size:12.5px;color:var(--muted);margin-bottom:8px;transition:.18s}
+.foot-col a:hover{color:var(--cyan)}
+.foot-bottom{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:#6d849c;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* Toast & Modal */
+.toast{
+  position:fixed;left:50%;bottom:38px;transform:translate(-50%,20px);
+  background:var(--cyan);color:#06121e;font-size:13.5px;font-weight:700;
+  padding:10px 22px;border-radius:26px;opacity:0;pointer-events:none;transition:.3s;z-index:300;
+  box-shadow:0 10px 30px rgba(74,210,201,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(4,10,19,.72);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:250;padding:20px;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:var(--panel);border:1px solid var(--line);border-radius:18px;
+  width:min(460px,100%);padding:26px;box-shadow:var(--shadow);animation:pop .26s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:18px;font-weight:800;margin-bottom:6px}
+.modal p{font-size:13px;color:var(--muted);margin-bottom:16px}
+.modal textarea,.modal input{
+  width:100%;background:var(--bg-soft);border:1px solid var(--line);border-radius:10px;
+  color:var(--txt);font-family:inherit;font-size:13.5px;padding:11px 13px;outline:none;margin-bottom:12px;
+}
+.modal textarea{min-height:92px;resize:vertical}
+.modal textarea:focus,.modal input:focus{border-color:var(--cyan)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end}
+.modal-close{position:absolute;top:14px;right:18px}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:24px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--panel-2);border:1px solid var(--line);color:var(--cyan);
+  font-size:18px;display:grid;place-items:center;z-index:120;opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--cyan);color:#06121e}
+
+/* 搜索反馈 */
+.search-feedback{
+  display:none;margin-top:12px;background:var(--panel-2);border:1px solid var(--line);
+  border-radius:11px;padding:12px 16px;font-size:13px;color:var(--muted);
+}
+.search-feedback.show{display:block}
+.search-feedback b{color:var(--cyan)}
+
+/* 响应式 */
+@media(max-width:1000px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-visual{order:-1}
+  .focus-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .insight-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rank-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:860px){
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:2px;
+    background:rgba(13,22,38,.98);border-bottom:1px solid var(--line);
+    padding:12px 4vw 18px;display:none;
+  }
+  nav.main-nav.open{display:flex}
+  nav.main-nav a{padding:11px 14px;font-size:15px}
+  .nav-toggle{display:block}
+  .head-inner{gap:12px}
+  .logo-text small{display:none}
+  .search-box{display:none}
+  .head-tools .btn{padding:9px 16px;font-size:13px}
+}
+@media(max-width:700px){
+  .sec{padding:44px 0}
+  .hero{padding:38px 0 44px}
+  .focus-grid,.author-grid,.eval-grid,.insight-grid,.topic-grid{grid-template-columns:1fr}
+  .vitem{grid-template-columns:38px minmax(0,1fr);gap:12px;padding:14px 6px}
+  .vright{grid-column:2;align-items:flex-start;flex-direction:row;flex-wrap:wrap;gap:10px}
+  .news-item{grid-template-columns:minmax(0,1fr);gap:5px}
+  .foot-grid{grid-template-columns:1fr;gap:24px}
+  .stats,.hero-stats{gap:22px}
+  .stat b{font-size:22px}
+  .cta-band{padding:26px 22px}
+  details summary{font-size:13.5px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头 -->
+<div class="sticky-head">
+  <div class="notice" id="noticeBar">
+    <div class="wrap">
+      <span class="notice-badge">官方发布</span>
+      <p class="notice-track">新版「光影长河」企划上线 · <b>《城市呼吸・第七季》</b>今日 20:00 全网首播 · 创作者冬季征片报名中 · 高清片库新增 326 部修复版本</p>
+      <button class="notice-close" id="noticeClose" aria-label="关闭公告">×</button>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">水母影视大全<small>JELLYFILM</small></span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#focus" class="active">焦点推荐</a>
+        <a href="#topics">专题企划</a>
+        <a href="#videos">影片索引</a>
+        <a href="#creators">创作者</a>
+        <a href="#insight">深度解析</a>
+        <a href="#reviews">观众口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="head-tools">
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜影片 / 创作者 / 专题" aria-label="站内搜索">
+          <button type="submit">搜索</button>
+        </form>
+        <button class="btn btn-primary" id="submitBtn">我要投稿</button>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 4:6 -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <span class="eyebrow">水母影视大全 · 官方首页</span>
+          <h1>水母影视大全<br><em>把好影像</em>留在片单里</h1>
+          <p class="hero-lead">作为深耕影视内容领域的垂直品牌，水母影视大全官网以高清正版片库、原创创作者社区与专业内容索引为核心，为影迷与创作团队搭建值得信赖的内容生态。</p>
+          <p class="hero-desc">我们持续运营超过 3800 部高清影片索引、42 个原创影像企划，并陪伴 1200 余位创作者完成从灵感到成片的全程记录。用户至上、品质优先，是这家企业长期坚持的底色。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#focus">进入焦点片单 →</a>
+            <a class="btn btn-ghost" href="#videos">浏览全部影片</a>
+            <button class="btn btn-ghost" id="shareBtn">分享官网</button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><b data-count="3800">0</b><span>高清影片索引</span></div>
+            <div class="stat"><b data-count="1240">0</b><span>入驻创作者</span></div>
+            <div class="stat"><b data-count="42">0</b><span>原创影像企划</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-float">本周更新 · 68 部</div>
+          <div class="hero-frame">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%230d2236'/%3E%3Cstop offset='0.55' stop-color='%231b4b60'/%3E%3Cstop offset='1' stop-color='%232b7d84'/%3E%3C/linearGradient%3E%3ClinearGradient id='sea' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234ad2c9' stop-opacity='0.85'/%3E%3Cstop offset='1' stop-color='%231a5f7a' stop-opacity='0.9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23sky)'/%3E%3Ccircle cx='620' cy='130' r='60' fill='%23ffd89b' opacity='0.9'/%3E%3Cpath d='M0 340 Q160 300 320 336 T640 330 T800 350 V550 H0 Z' fill='url(%23sea)'/%3E%3Cpath d='M0 400 Q200 360 400 396 T800 388 V550 H0 Z' fill='%23123a52' opacity='0.85'/%3E%3Cg stroke='%234ad2c9' stroke-width='3' fill='none' opacity='0.7'%3E%3Cpath d='M120 470 q30 -70 60 0 q30 -70 60 0'/%3E%3Cpath d='M520 490 q26 -60 52 0 q26 -60 52 0'/%3E%3C/g%3E%3Cg fill='%23e8f7f5' opacity='0.9'%3E%3Ccircle cx='190' cy='90' r='2.4'/%3E%3Ccircle cx='300' cy='60' r='1.8'/%3E%3Ccircle cx='410' cy='110' r='2.2'/%3E%3Ccircle cx='700' cy='70' r='1.7'/%3E%3Ccircle cx='540' cy='40' r='2'/%3E%3C/g%3E%3Cpath d='M330 240 q22 -48 44 0 q22 -48 44 0 l0 46 q-44 30 -88 0 z' fill='%23c8f4ef' opacity='0.85'/%3E%3C/svg%3E" alt="水母影视大全官网首屏主视觉：深海蓝暮色下的光影潮汐与影片索引意象" width="800" height="550">
+            <div class="hero-tag"><span class="dot"></span>《城市呼吸・第七季》正在首播</div>
+          </div>
+        </div>
+      </div>
+      <div class="search-feedback" id="searchFeedback"></div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- S3 焦点内容（一幅重点大图与文字列表） -->
+  <section class="sec" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>焦点推荐 · <span>水母影视大全</span>本周精选</h2>
+          <p>编辑部从近 300 条更新中筛出 3 部重点影像与 5 条值得加入片单的口碑作品，覆盖城市记录、人物访谈与影像实验。</p>
+        </div>
+        <a class="sec-link" href="#videos">查看完整片单</a>
+      </div>
+      <div class="focus-grid">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23203a55'/%3E%3Cstop offset='1' stop-color='%230f1b2d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23g1)'/%3E%3Cg fill='none' stroke='%234ad2c9' stroke-width='2' opacity='0.55'%3E%3Crect x='60' y='70' width='200' height='220' rx='6'/%3E%3Crect x='250' y='110' width='160' height='180' rx='6'/%3E%3Crect x='400' y='50' width='180' height='240' rx='6'/%3E%3C/g%3E%3Cg fill='%23ffb454' opacity='0.8'%3E%3Ccircle cx='110' cy='140' r='16'/%3E%3Ccircle cx='320' cy='170' r='12'/%3E%3Ccircle cx='470' cy='130' r='18'/%3E%3C/g%3E%3Cpath d='M0 300 L120 250 L250 300 L380 250 L520 300 L640 260 V360 H0 Z' fill='%230d1626' opacity='0.65'/%3E%3C/svg%3E" alt="《城市呼吸・第七季》城市建筑剪影与霓虹光点封面" width="640" height="360">
+            <span class="play-ic">▶</span>
+          </div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">专题首播</span><span class="tag amber">城市探索</span></div>
+            <h3><a href="#topics">城市呼吸・第七季：凌晨四点的菜市场与收摊的人</a></h3>
+            <p>跟随三位摊主走完一个完整昼夜，<span style="color:var(--cyan)">水母影视大全</span>原创团队以 14 天连续跟拍，记录城市醒来的第一声问候。</p>
+            <div class="meta-row">
+              <span class="meta-item">导演 沈潮生</span>
+              <div class="act-row">
+                <button class="act-btn" data-like>赞 <span>328</span></button>
+                <button class="act-btn" data-save>收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='g2' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23472d55'/%3E%3Cstop offset='1' stop-color='%232a4b63'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23g2)'/%3E%3Ccircle cx='320' cy='160' r='86' fill='none' stroke='%23ff7aa2' stroke-width='3' opacity='0.85'/%3E%3Ccircle cx='320' cy='160' r='52' fill='%23ff7aa2' opacity='0.22'/%3E%3Cpath d='M320 74 L320 246 M234 160 L406 160' stroke='%23e8f1f8' stroke-width='1.4' opacity='0.45'/%3E%3Cg fill='%234ad2c9'%3E%3Crect x='90' y='250' width='44' height='60' rx='4' opacity='0.8'/%3E%3Crect x='150' y='220' width='44' height='90' rx='4' opacity='0.6'/%3E%3Crect x='460' y='230' width='44' height='80' rx='4' opacity='0.7'/%3E%3Crect x='520' y='196' width='44' height='114' rx='4' opacity='0.5'/%3E%3C/g%3E%3C/svg%3E" alt="人物访谈影像《导演的第十三次重来》抽象光圈与声波构图" width="640" height="360">
+            <span class="play-ic">▶</span>
+          </div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag pink">人物访谈</span><span class="tag">创作幕后</span></div>
+            <h3><a href="#creators">导演的第十三次重来：一个镜头为什么值得等七天</a></h3>
+            <p>与独立导演对谈两小时，聊一部 38 分钟短片背后的取舍，也聊平台如何为原创影像留出耐心的空间。</p>
+            <div class="meta-row">
+              <span class="meta-item">主持 林见山</span>
+              <div class="act-row">
+                <button class="act-btn" data-like>赞 <span>204</span></button>
+                <button class="act-btn" data-save>收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='g3' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23143f3c'/%3E%3Cstop offset='1' stop-color='%23233b2a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23g3)'/%3E%3Cg stroke='%237ee7a8' stroke-width='2.4' fill='none' opacity='0.75'%3E%3Cpath d='M40 300 C160 210 240 270 340 180 C420 110 520 140 600 80'/%3E%3Cpath d='M40 330 C170 250 260 300 360 220 C440 150 530 180 600 120'/%3E%3C/g%3E%3Cg fill='%23ffd89b'%3E%3Ccircle cx='340' cy='180' r='9'/%3E%3Ccircle cx='160' cy='252' r='6'/%3E%3Ccircle cx='520' cy='140' r='7'/%3E%3C/g%3E%3Ctext x='60' y='90' font-size='30' fill='%23e8f1f8' font-family='sans-serif' opacity='0.8'%3E%E5%B1%B1%E9%87%8E%E8%AE%B0%E5%BD%95%3C/text%3E%3C/svg%3E" alt="《山野记录・沿着溪流上溯三十公里》山径与溪流线条插画封面" width="640" height="360">
+            <span class="play-ic">▶</span>
+          </div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">户外活动</span><span class="tag amber">治愈影像</span></div>
+            <h3><a href="#insight">山野记录・沿着溪流上溯三十公里</a></h3>
+            <p>四位户外记录者用 5 天时间沿溪上溯，影像里没有台词，只有水声、脚步和一段段被放慢的时间。</p>
+            <div class="meta-row">
+              <span class="meta-item">出品 野径工作室</span>
+              <div class="act-row">
+                <button class="act-btn" data-like>赞 <span>176</span></button>
+                <button class="act-btn" data-save>收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频文字列表 -->
+  <section class="sec" id="videos" style="padding-top:10px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>影片索引 · <span>高清片库</span>新增精选</h2>
+          <p>以文字索引方式呈现，加载更快、信息更全。点击条目可查看简介、标签与创作者信息。</p>
+        </div>
+        <a class="sec-link" href="#topics">按专题浏览</a>
+      </div>
+      <div class="vlist">
+        <div class="vitem">
+          <div class="vindex">01</div>
+          <div class="vmain">
+            <h3><a href="#focus">夜市三十七号：一份炒粉的十二年</a></h3>
+            <p>跟随一位夜市摊主从备菜到收摊，水母影视大全记录下这座城市最踏实的深夜烟火。</p>
+            <div class="tagline"><span class="tag">美食烹饪</span><span class="tag amber">日常记录</span></div>
+          </div>
+          <div class="vright">
+            <span class="vstat">播放 12.8万 · 赞 3421 · 藏 986</span>
+            <div class="act-row">
+              <button class="act-btn" data-like>点赞</button>
+              <button class="act-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </div>
+        <div class="vitem">
+          <div class="vindex">02</div>
+          <div class="vmain">
+            <h3><a href="#creators">一场婚礼的四个机位：小型团队的拍摄攻略</a></h3>
+            <p>从机位布置到收音细节，创作者把完整流程拆成 6 个可复用步骤，适合刚入行的影像团队。</p>
+            <div class="tagline"><span class="tag">实用技巧</span><span class="tag">教程干货</span></div>
+          </div>
+          <div class="vright">
+            <span class="vstat">播放 8.6万 · 赞 2104 · 藏 1452</span>
+            <div class="act-row">
+              <button class="act-btn" data-like>点赞</button>
+              <button class="act-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </div>
+        <div class="vitem">
+          <div class="vindex">03</div>
+          <div class="vmain">
+            <h3><a href="#insight">旧胶片修复笔记：让 1998 年的夏天重新显影</a></h3>
+            <p>团队分享胶片数字化与色彩还原的全过程，包含设备清单、参数设置与常见误区。</p>
+            <div class="tagline"><span class="tag amber">深度测评</span><span class="tag">艺术美学</span></div>
+          </div>
+          <div class="vright">
+            <span class="vstat">播放 6.2万 · 赞 1687 · 藏 903</span>
+            <div class="act-row">
+              <button class="act-btn" data-like>点赞</button>
+              <button class="act-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </div>
+        <div class="vitem">
+          <div class="vindex">04</div>
+          <div class="vmain">
+            <h3><a href="#topics">小镇图书馆的一天：安静也可以被拍下来</a></h3>
+            <p>没有旁白与配乐，只有翻书、脚步和窗外的雨。一次关于治愈影像的克制尝试。</p>
+            <div class="tagline"><span class="tag">治愈影像</span><span class="tag pink">生活方式</span></div>
+          </div>
+          <div class="vright">
+            <span class="vstat">播放 5.4万 · 赞 1492 · 藏 1288</span>
+            <div class="act-row">
+              <button class="act-btn" data-like>点赞</button>
+              <button class="act-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </div>
+        <div class="vitem">
+          <div class="vindex">05</div>
+          <div class="vmain">
+            <h3><a href="#reviews">一只猫的三年：萌宠日常里的陪伴成长</a></h3>
+            <p>创作者用三年零散素材剪成 12 分钟，评论区里聚集了大量同样被宠物治愈的观众。</p>
+            <div class="tagline"><span class="tag">萌宠日常</span><span class="tag">情感故事</span></div>
+          </div>
+          <div class="vright">
+            <span class="vstat">播放 21.5万 · 赞 8903 · 藏 2107</span>
+            <div class="act-row">
+              <button class="act-btn" data-like>点赞</button>
+              <button class="act-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </div>
+        <div class="vitem">
+          <div class="vindex">06</div>
+          <div class="vmain">
+            <h3><a href="#news">行业观察：中小影像团队如何在内容生态中成长</a></h3>
+            <p>结合平台运营数据与三位工作室负责人的经验，讨论稳定产出与品质之间的平衡。</p>
+            <div class="tagline"><span class="tag amber">行业观察</span><span class="tag">商业观察</span></div>
+          </div>
+          <div class="vright">
+            <span class="vstat">播放 4.7万 · 赞 1105 · 藏 767</span>
+            <div class="act-row">
+              <button class="act-btn" data-like>点赞</button>
+              <button class="act-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section class="sec" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>专题企划 · <span>水母影视</span>原创影像计划</h2>
+          <p>平台持续运营 42 个影像企划，覆盖城市、山野、人物与手作。每个专题均标注更新状态与代表条目，方便按兴趣追更。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-main">
+          <div class="tm-img">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400'%3E%3Cdefs%3E%3ClinearGradient id='tg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231a2f47'/%3E%3Cstop offset='1' stop-color='%23324a6b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='400' fill='url(%23tg)'/%3E%3Cg opacity='0.9'%3E%3Crect x='70' y='90' width='130' height='220' fill='%231b3d4f'/%3E%3Crect x='220' y='130' width='100' height='180' fill='%23225566'/%3E%3Crect x='340' y='60' width='150' height='250' fill='%23133b52'/%3E%3Crect x='510' y='120' width='110' height='190' fill='%232a4a63'/%3E%3Crect x='640' y='80' width='110' height='230' fill='%23193a4e'/%3E%3C/g%3E%3Cg fill='%23ffb454' opacity='0.85'%3E%3Crect x='90' y='120' width='18' height='24'/%3E%3Crect x='124' y='120' width='18' height='24'/%3E%3Crect x='158' y='120' width='18' height='24'/%3E%3Crect x='250' y='170' width='16' height='22'/%3E%3Crect x='286' y='170' width='16' height='22'/%3E%3Crect x='370' y='100' width='20' height='26'/%3E%3Crect x='410' y='100' width='20' height='26'/%3E%3Crect x='450' y='100' width='20' height='26'/%3E%3Crect x='670' y='120' width='18' height='24'/%3E%3Crect x='704' y='120' width='18' height='24'/%3E%3C/g%3E%3Cpath d='M0 350 Q200 310 400 346 T800 340 V400 H0 Z' fill='%230d1626'/%3E%3C/svg%3E" alt="水母影视大全原创企划「城市呼吸」夜景楼群与暖色窗灯插画" width="800" height="400">
+          </div>
+          <div class="tm-body">
+            <span class="status">持续更新中 · 已上线 18 集</span>
+            <h3>城市呼吸：给每座城市一次完整呼吸</h3>
+            <p>这是水母影视大全最具代表性的原创企划之一，由平台编辑部与 7 个地方创作团队共同完成，用长镜头与无旁白的方式记录城市的清晨、午后与深夜。</p>
+            <ul class="mini-list">
+              <li>第七季《凌晨四点的菜市场与收摊的人》已首播</li>
+              <li>第五季《一次完整的通勤》获年度口碑影像提名</li>
+              <li>开放征片：2027 年城市短纪录片可在线报名</li>
+            </ul>
+          </div>
+        </article>
+        <div class="topic-side">
+          <article class="card">
+            <span class="status">连载中 · 更新至第 9 期</span>
+            <h3>手作档口：双手如何在城市里留下痕迹</h3>
+            <p style="font-size:13px;color:var(--muted);margin:6px 0 12px">围绕修表、制伞、木工与皮具，记录手作人在快节奏中的坚持。</p>
+            <ul class="mini-list">
+              <li>修表匠的 41 年：零件小到看不清</li>
+              <li>一把竹伞的 23 道工序</li>
+              <li>木工房里的第八张椅子</li>
+            </ul>
+          </article>
+          <article class="card">
+            <span class="status" style="color:var(--amber)">报名中 · 冬季征片</span>
+            <h3>光影长河：给新人的第一部长片</h3>
+            <p style="font-size:13px;color:var(--muted);margin:6px 0 12px">面向首次创作长片的团队，提供剪辑支持与官方发布资源位。</p>
+            <ul class="mini-list">
+              <li>作品时长 30 分钟以上，题材不限</li>
+              <li>入选团队可获剪辑工坊指导</li>
+              <li>投稿入口在本页底部开放</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵（双列简介） -->
+  <section class="sec" id="creators">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>创作者矩阵 · <span>水母影视</span>社区的中坚力量</h2>
+          <p>社区目前有 1240 位入驻创作者，覆盖纪录片、短片、手作、美食与户外等方向。以下为本季度推荐的 6 位。</p>
+        </div>
+        <a class="sec-link" href="#faq">如何入驻</a>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar a1">沈</div>
+          <div class="ainfo">
+            <h3>沈潮生 <small>签约导演</small></h3>
+            <div class="afield">城市纪录片 · 长镜头叙事</div>
+            <p>在水母影视大全发布 34 部作品，擅长用极少的台词完成完整表达。《城市呼吸》系列多集由其执导，长期关注城市边缘职业与普通人的日常秩序。</p>
+            <div class="anum"><span>作品 <b>34</b></span><span>粉丝 <b>8.6万</b></span></div>
+            <button class="author-more" data-author="沈潮生：城市纪录片导演，代表作《城市呼吸》系列、《一次完整的通勤》，坚持长镜头与现场收音。">查看主页</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a2">林</div>
+          <div class="ainfo">
+            <h3>林见山 <small>主持人</small></h3>
+            <div class="afield">人物访谈 · 文化访谈</div>
+            <p>主持平台访谈栏目《第十三次重来》，与大银幕之外的幕后工作者对话。提问克制、耐心，常被观众称为最会倾听的主持人。已累计完成 120 场深度访谈。</p>
+            <div class="anum"><span>作品 <b>58</b></span><span>粉丝 <b>6.3万</b></span></div>
+            <button class="author-more" data-author="林见山：访谈主持人，栏目《第十三次重来》，累计 120 场深度访谈，关注创作背后的取舍。">查看主页</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a3">顾</div>
+          <div class="ainfo">
+            <h3>顾野 <small>户外记录</small></h3>
+            <div class="afield">户外活动 · 治愈影像</div>
+            <p>带着一台轻量相机走完 3000 公里山径，作品很少使用配乐，坚持保留自然原声。在水母影视大全发布的山野记录系列播放破千万，是平台户外方向的代表创作者。</p>
+            <div class="anum"><span>作品 <b>26</b></span><span>粉丝 <b>11.2万</b></span></div>
+            <button class="author-more" data-author="顾野：户外记录者，山野记录系列作者，主张原声与克制剪辑，累计徒步 3000 公里。">查看主页</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a4">周</div>
+          <div class="ainfo">
+            <h3>周一勺 <small>美食博主</small></h3>
+            <div class="afield">美食烹饪 · 日常记录</div>
+            <p>专注于城市夜市与街头小吃，拍片前习惯先与摊主聊上三天。作品《夜市三十七号》在站内引发大量观众分享家乡味道，评论区常变成地方美食地图。</p>
+            <div class="anum"><span>作品 <b>47</b></span><span>粉丝 <b>9.8万</b></span></div>
+            <button class="author-more" data-author="周一勺：美食影像作者，聚焦夜市与街头小吃，代表作《夜市三十七号：一份炒粉的十二年》。">查看主页</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a5">苏</div>
+          <div class="ainfo">
+            <h3>苏栖 <small>技术顾问</small></h3>
+            <div class="afield">教程干货 · 实用技巧</div>
+            <p>影视技术类创作者，擅长把复杂流程拆成可复用步骤。其婚礼多机位攻略与旧胶片修复笔记在站内的收藏量长期位列前五，被不少新团队当作入门手册。</p>
+            <div class="anum"><span>作品 <b>63</b></span><span>粉丝 <b>7.5万</b></span></div>
+            <button class="author-more" data-author="苏栖：影视技术类创作者，代表作《一场婚礼的四个机位》《旧胶片修复笔记》，专注可复用的实操方法。">查看主页</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a6">叶</div>
+          <div class="ainfo">
+            <h3>叶知白 <small>新人榜第一</small></h3>
+            <div class="afield">萌宠日常 · 情感故事</div>
+            <p>2026 年入驻水母影视大全，用三年零散素材剪出首部长片《一只猫的三年》。作品真实、温暖，短短半年便在站内积累大量忠实观众，是新创作者成长的代表样本。</p>
+            <div class="anum"><span>作品 <b>18</b></span><span>粉丝 <b>5.1万</b></span></div>
+            <button class="author-more" data-author="叶知白：2026 年入驻的萌宠影像作者，代表作《一只猫的三年》，以长期素材记录获得关注。">查看主页</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 深度解析（关键词解析 800 字以上） -->
+  <section class="sec" id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>深度解析 · 如何理解 <span>水母影视大全</span></h2>
+          <p>作为一家持续运营的影视品牌，我们整理了一份关于平台定位、内容生态与品质标准的说明，帮助新观众与创作者更快理解这家企业的运作方式。</p>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:28px">
+        <div>
+          <h3 style="font-size:17px;margin-bottom:10px;color:var(--cyan)">一、水母影视大全是什么：从索引到内容生态</h3>
+          <p style="font-size:14px;color:#c0d3e2;margin-bottom:16px">水母影视大全起步于影视资源索引，最初只做一件事：把分散在各处的影片信息整理成清晰、可检索的目录。随着用户规模增长，这个索引逐渐演变成真正的内容生态——不只是告诉你有什么可以看，还告诉你这部片子由谁拍、为什么值得看、背后有什么故事。今天的官方网站承担三项核心职能：高清片库的结构化索引、原创影像企划的官方发布、以及创作者社区的持续运营。对普通影迷而言，它是找片子的入口；对创作团队而言，它是作品被看见的渠道。企业并不追求规模上的急速扩张，而更看重每一条索引是否准确、每一部原创是否经得起回看。</p>
+          <h3 style="font-size:17px;margin-bottom:10px;color:var(--cyan)">二、品质与正版：平台如何筛选内容</h3>
+          <p style="font-size:14px;color:#c0d3e2;margin-bottom:16px">在水母影视大全，所有入库影片都要经过三道核查：来源合规性、画面清晰度、基础信息完整度。正版与高清不是宣传口号，而是入库的硬性门槛。平台建立了分级品质标签，把修复版、重制版与原生高清区分开来，观众在片单页面能一眼判断画质来源。与此同时，编辑部会为每部重点作品补充简介、创作者信息与相关专题链接，避免用户点开之后只看到一段空泛描述。这种近乎笨拙的整理方式，正是水母影视大全的口碑来源——用户首选往往不是因为片库最大，而是因为信息最可信、最专业。行业内有团队直接把平台页面当作资料库使用，这让我们更加谨慎。</p>
+          <h3 style="font-size:17px;margin-bottom:10px;color:var(--cyan)">三、创作者社区：真实与温暖的内容底色</h3>
+          <p style="font-size:14px;color:#c0d3e2;margin-bottom:16px">平台相信，好内容来自被认真对待的创作者。水母影视大全为入驻作者提供的不只是上传入口，还包括选题建议、剪辑工坊、专题推荐位与官方发布资源。我们设置了新人成长路径：从第一条短片到第一个专题，平台会给出阶段性反馈，而不是把作品丢进流量池里自生自灭。这也是为什么许多创作者愿意长期留在社区——他们的作品在这里有稳定的观众，也有懂行的同行。多元与包容体现在题材上：城市记录、手作、萌宠、户外、美食都可以找到自己的位置。真实、温暖的影像力量，比短期热度更接近这家企业想做的事。</p>
+          <h3 style="font-size:17px;margin-bottom:10px;color:var(--cyan)">四、社会责任与长期主义：一家视频品牌的选择</h3>
+          <p style="font-size:14px;color:#c0d3e2">影视内容天然具有影响力，因此水母影视大全把社会责任放在与内容品质同等的位置。平台持续参与地方影像档案的整理，为非遗手作、城市记忆与普通劳动者留下记录；也为青少年影像教育提供公开课与公益展映。我们深知，一家视频品牌的价值不仅在于播放量，更在于它是否让更多真实的故事被看见。未来，水母影视大全将继续深耕垂直领域，把索引做细、把专题做深、把社区做暖，以匠心对待每一次更新。这是官网向所有观众与创作者的承诺，也是品牌长期运营的底气。</p>
+        </div>
+        <div>
+          <div class="insight" style="margin-bottom:20px">
+            <div class="in-img">
+              <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23132035'/%3E%3Cg stroke='%235b8def' stroke-width='1.6' opacity='0.6' fill='none'%3E%3Cpath d='M60 300 L160 200 L260 240 L360 140 L460 180 L580 80'/%3E%3C/g%3E%3Cg fill='%234ad2c9'%3E%3Ccircle cx='160' cy='200' r='7'/%3E%3Ccircle cx='360' cy='140' r='9'/%3E%3Ccircle cx='580' cy='80' r='6'/%3E%3C/g%3E%3Cg fill='%23ffb454' opacity='0.6'%3E%3Crect x='90' y='70' width='90' height='12' rx='6'/%3E%3Crect x='90' y='96' width='140' height='12' rx='6'/%3E%3C/g%3E%3C/svg%3E" alt="水母影视大全内容筛选流程示意图：从索引到品质分级" width="640" height="360">
+            </div>
+            <div class="in-body">
+              <h3>内容筛选流程公开：三道核查与品质分级</h3>
+              <p>编辑部把文章提到的核查流程整理成一页说明，附常见问题与投稿要求。</p>
+            </div>
+          </div>
+          <div class="insight">
+            <div class="in-img">
+              <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%232a2033'/%3E%3Cg fill='%23ff7aa2' opacity='0.75'%3E%3Ccircle cx='150' cy='180' r='46'/%3E%3Ccircle cx='320' cy='150' r='34'/%3E%3Ccircle cx='480' cy='200' r='42'/%3E%3C/g%3E%3Cg stroke='%23e8f1f8' stroke-width='1.2' opacity='0.4' fill='none'%3E%3Cpath d='M150 180 L320 150 L480 200'/%3E%3Cpath d='M150 180 Q240 260 320 300 M480 200 Q400 280 320 300'/%3E%3C/g%3E%3C/svg%3E" alt="创作者社区关系网络示意：作者、作品与观众的连接节点" width="640" height="360">
+            </div>
+            <div class="in-body">
+              <h3>创作者关系网络：社区如何持续生长</h3>
+              <p>一张图看清作者、专题与观众之间的连接，以及新人被推荐的路径。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据榜单 -->
+  <section class="sec" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>口碑与榜单 · <span>水母影视</span>本周数据</h2>
+          <p>热度榜、新人榜与口碑榜由平台播放、收藏与评论数据综合生成，每周一更新。榜单只作为参考，好作品往往需要一点时间。</p>
+        </div>
+      </div>
+      <div class="rank-grid">
+        <div class="rank-col">
+          <h3>热度榜 <i>播放综合</i></h3>
+          <ol>
+            <li><span class="rk">1</span><span class="rname">一只猫的三年<em>萌宠日常</em></span><span class="rval">21.5万</span></li>
+            <li><span class="rk">2</span><span class="rname">城市呼吸・第七季<em>城市探索</em></span><span class="rval">18.2万</span></li>
+            <li><span class="rk">3</span><span class="rname">夜市三十七号<em>美食烹饪</em></span><span class="rval">12.8万</span></li>
+            <li><span class="rk">4</span><span class="rname">山野记录<em>户外活动</em></span><span class="rval">9.6万</span></li>
+            <li><span class="rk">5</span><span class="rname">婚礼四个机位<em>教程干货</em></span><span class="rval">8.6万</span></li>
+          </ol>
+        </div>
+        <div class="rank-col">
+          <h3>新人榜 <i>入驻半年内</i></h3>
+          <ol>
+            <li><span class="rk">1</span><span class="rname">叶知白<em>萌宠日常</em></span><span class="rval">5.1万粉</span></li>
+            <li><span class="rk">2</span><span class="rname">陈小满<em>家居收纳</em></span><span class="rval">3.4万粉</span></li>
+            <li><span class="rk">3</span><span class="rname">北岸影像<em>城市探索</em></span><span class="rval">2.9万粉</span></li>
+            <li><span class="rk">4</span><span class="rname">阿禾<em>手作DIY</em></span><span class="rval">2.2万粉</span></li>
+            <li><span class="rk">5</span><span class="rname">晚风工作室<em>情感故事</em></span><span class="rval">1.8万粉</span></li>
+          </ol>
+        </div>
+        <div class="rank-col">
+          <h3>口碑榜 <i>评分与收藏</i></h3>
+          <ol>
+            <li><span class="rk">1</span><span class="rname">小镇图书馆的一天<em>治愈影像</em></span><span class="rval">9.6分</span></li>
+            <li><span class="rk">2</span><span class="rname">旧胶片修复笔记<em>艺术美学</em></span><span class="rval">9.4分</span></li>
+            <li><span class="rk">3</span><span class="rname">导演的第十三次重来<em>人物访谈</em></span><span class="rval">9.3分</span></li>
+            <li><span class="rk">4</span><span class="rname">一次完整的通勤<em>城市记录</em></span><span class="rval">9.1分</span></li>
+            <li><span class="rk">5</span><span class="rname">竹伞的 23 道工序<em>手作DIY</em></span><span class="rval">8.9分</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 双列短评 -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>观众口碑 · <span>水母影视大全</span>社区评价</h2>
+          <p>截取自真实评论区的 6 条短评，保留原话与长度差异，不做统一润色。</p>
+        </div>
+      </div>
+      <div class="eval-grid">
+        <div class="eval">
+          <p>“《城市呼吸》第七季第一集看完发了很久的呆。凌晨四点的菜市场，水母影视大全真的拍出了那种潮湿又热闹的质感，收摊那段几乎没有台词，但我记住了每个人的脸。”</p>
+          <footer><span>@凌晨四点的猫</span><span class="stars">★★★★★</span></footer>
+        </div>
+        <div class="eval">
+          <p>“技术类内容里少见的把步骤讲清楚，四个机位那期我直接转给了工作室新人，收藏数高是有道理的。”</p>
+          <footer><span>@幕后小陈</span><span class="stars">★★★★★</span></footer>
+        </div>
+        <div class="eval">
+          <p>“新人榜第一那只猫的片子，我一开始以为是普通萌宠视频，看到后面才发现是三年时间线，节奏很稳，剪辑很有耐心。”</p>
+          <footer><span>@一只橘子</span><span class="stars">★★★★☆</span></footer>
+        </div>
+        <div class="eval">
+          <p>“找老片子方便，索引做得清楚，画质还标了修复版，水母影视大全这点真的专业。”</p>
+          <footer><span>@放映室老周</span><span class="stars">★★★★★</span></footer>
+        </div>
+        <div class="eval">
+          <p>“个人希望专题更新再快一点，城市呼吸每一季之间等得有点久。但内容本身没得说，画面和收音都很干净。”</p>
+          <footer><span>@山间来客</span><span class="stars">★★★★☆</span></footer>
+        </div>
+        <div class="eval">
+          <p>“投稿过一次山野短片，编辑给了很具体的反馈，不是模板回复，这点挺打动我的。后来片子上了专题，播放不算高，但评论区很温暖。”</p>
+          <footer><span>@顾野的观众</span><span class="stars">★★★★★</span></footer>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 + 合作品牌 + FAQ -->
+  <section class="sec" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>企业动态 · <span>官方发布</span>与更新日志</h2>
+          <p>来自水母影视大全官方网站的近期公告，包括片库更新、专题上线与合作进展。</p>
+        </div>
+      </div>
+      <div class="news-list">
+        <a class="news-item" href="#topics"><span class="news-date">2026.11.28</span><b>《城市呼吸・第七季》正式首播，共 6 集</b><small>官方发布</small></a>
+        <a class="news-item" href="#videos"><span class="news-date">2026.11.20</span><b>高清片库新增 326 部修复版本，支持画质标签筛选</b><small>片库更新</small></a>
+        <a class="news-item" href="#creators"><span class="news-date">2026.11.12</span><b>冬季征片「光影长河」开放报名，面向首次创作长片的团队</b><small>比赛报名</small></a>
+        <a class="news-item" href="#faq"><span class="news-date">2026.11.03</span><b>剪辑工坊第三期结束，12 位创作者完成结业作品</b><small>社区运营</small></a>
+        <a class="news-item" href="#insight"><span class="news-date">2026.10.22</span><b>内容筛选流程说明页上线，公开品质分级标准</b><small>企业动态</small></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>合作品牌 · <span>内容生态</span>伙伴</h2>
+          <p>与影视制作、影像教育及地方文化机构保持长期合作，共同推动原创影像被更多人看见。</p>
+        </div>
+      </div>
+      <div class="partners">
+        <div class="partner">汐岸影业<span>联合出品</span></div>
+        <div class="partner">北岸影像学院<span>影像教育</span></div>
+        <div class="partner">野径工作室<span>户外记录</span></div>
+        <div class="partner">城市记忆档案馆<span>地方文化</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>帮助中心 · 关于 <span>水母影视</span>的常见问题</h2>
+          <p>以下是观众与创作者最常提出的问题，点击即可展开查看。</p>
+        </div>
+      </div>
+      <div class="faq-wrap">
+        <details open>
+          <summary>水母影视大全是什么平台？</summary>
+          <p>水母影视大全是一个以高清影视索引、原创影像企划与创作者社区为核心的视频品牌。官方网站提供片库检索、专题浏览、创作者主页与投稿入口，所有重点内容均由编辑部整理与官方发布。</p>
+        </details>
+        <details>
+          <summary>平台上的影片画质如何保证？</summary>
+          <p>每部入库影片都会经过来源合规、画面清晰度与信息完整度三道核查，并在页面上标注修复版、重制版或原生高清标签。若有画质问题，可通过反馈入口提交，编辑部会在 3 个工作日内核实处理。</p>
+        </details>
+        <details>
+          <summary>如何成为水母影视大全的创作者？</summary>
+          <p>点击页面上的投稿按钮即可提交资料与作品链接。平台对题材保持多元与包容，纪录片、短片、手作、美食、户外与萌宠方向均欢迎。审核周期一般为 7 个工作日，通过后会收到入驻指引。</p>
+        </details>
+        <details>
+          <summary>冬季征片「光影长河」有题材限制吗？</summary>
+          <p>不限题材，要求作品时长在 30 分钟以上，且为团队首次创作长片。入选团队可获得剪辑工坊指导、专题推荐位与官方发布资源，报名截止时间为 2027 年 1 月 20 日。</p>
+        </details>
+        <details>
+          <summary>平台是否支持下载或离线观看？</summary>
+          <p>部分版权方授权的内容支持官方客户端下载，页面会以图标标注。未标注的内容仅提供在线观看。请通过官方渠道获取内容，尊重正版，这也是社区持续运营的基础。</p>
+        </details>
+        <details>
+          <summary>为什么专题更新节奏比较慢？</summary>
+          <p>水母影视大全坚持把专题做深而不是做快。每一个企划从选题到成片通常需要 1 至 3 个月，编辑部宁愿推迟上线，也不愿牺牲影像品质与叙事完整度。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的影像，放进水母影视大全的下一期专题</h2>
+          <p>无论是城市记录、手作日常还是户外见闻，只要真实、有耐心，我们都愿意给它一个被看见的位置。投稿前建议先阅读帮助中心的入驻说明。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="submitBtn2">在线投稿</button>
+          <button class="btn btn-ghost" id="copyBtn">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span class="logo-text">水母影视大全<small>JELLYFILM</small></span>
+        </a>
+        <p>水母影视大全官方网站 | 版权所有 | 持续运营中。我们以高清正版片库、原创专题企划与创作者社区，陪伴每一位影迷与创作者成长。</p>
+      </div>
+      <div class="foot-col">
+        <h4>浏览内容</h4>
+        <a href="#focus">焦点推荐</a>
+        <a href="#topics">专题企划</a>
+        <a href="#videos">影片索引</a>
+        <a href="#reviews">口碑榜单</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于品牌</h4>
+        <a href="#insight">深度解析</a>
+        <a href="#news">企业动态</a>
+        <a href="#creators">创作者矩阵</a>
+        <a href="#faq">帮助中心</a>
+      </div>
+      <div class="foot-col">
+        <h4>参与共建</h4>
+        <a href="#faq">入驻说明</a>
+        <a href="#faq">冬季征片报名</a>
+        <a href="#top">投稿入口</a>
+        <a href="#top">反馈与建议</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 水母影视大全 · 官方网站 · 未经授权禁止转载与搬运</span>
+      <span>备案号：虚拟备案 2026000000 号 · 持续运营中</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">已复制</div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal" style="position:relative">
+    <button class="act-btn modal-close" id="modalClose" style="position:absolute;top:12px;right:12px;border:0;font-size:18px">×</button>
+    <h3>投稿至水母影视大全</h3>
+    <p>请填写作品基本信息，编辑部会在 7 个工作日内给予具体反馈。</p>
+    <input type="text" id="subName" placeholder="你的昵称 / 团队名称" aria-label="昵称">
+    <input type="text" id="subTitle" placeholder="作品标题，例如：城市呼吸・第八季预告" aria-label="作品标题">
+    <textarea id="subDesc" placeholder="简单描述作品内容、时长与拍摄周期..." aria-label="作品描述"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="subCancel">稍后再说</button>
+      <button class="btn btn-primary" id="subSend">提交作品</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2100);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    mainNav.classList.toggle('open');
+    navToggle.textContent = mainNav.classList.contains('open') ? '×' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 公告条关闭 */
+  document.getElementById('noticeClose').addEventListener('click', function(){
+    document.getElementById('noticeBar').style.display = 'none';
+  });
+
+  /* 搜索反馈 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var feedback = document.getElementById('searchFeedback');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    if(!kw){
+      feedback.innerHTML = '请输入关键词后再搜索，例如「城市呼吸」「山野记录」「新人榜」。';
+      feedback.classList.add('show');
+      return;
+    }
+    feedback.innerHTML = '正在为「<b>' + kw.replace(/[<>&]/g,'') + '</b>」检索水母影视大全片库，已为你匹配相关专题与创作者主页。可在下方片单与创作者板块继续浏览。';
+    feedback.classList.add('show');
+    toast('已检索：' + kw);
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var numSpan = likeBtn.querySelector('span');
+      var liked = likeBtn.classList.toggle('liked');
+      if(numSpan){
+        var n = parseInt(numSpan.textContent, 10) || 0;
+        numSpan.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      }
+      toast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('[data-save]');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入你的片单' : '已从片单移除');
+    }
+  });
+
+  /* 作者信息弹窗（用 toast 轻量展示，保持页面简洁） */
+  document.addEventListener('click', function(e){
+    var ab = e.target.closest('[data-author]');
+    if(ab){
+      toast(ab.getAttribute('data-author'));
+    }
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  function openSubmit(){ submitModal.classList.add('open'); }
+  function closeSubmit(){ submitModal.classList.remove('open'); }
+  document.getElementById('submitBtn').addEventListener('click', openSubmit);
+  document.getElementById('submitBtn2').addEventListener('click', openSubmit);
+  document.getElementById('modalClose').addEventListener('click', closeSubmit);
+  document.getElementById('subCancel').addEventListener('click', closeSubmit);
+  submitModal.addEventListener('click', function(e){ if(e.target === submitModal) closeSubmit(); });
+  document.getElementById('subSend').addEventListener('click', function(){
+    var n = document.getElementById('subName').value.trim();
+    var t = document.getElementById('subTitle').value.trim();
+    if(!n || !t){
+      toast('请填写昵称与作品标题');
+      return;
+    }
+    closeSubmit();
+    toast('投稿已收到，编辑部将尽快联系你');
+    document.getElementById('subName').value = '';
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subDesc').value = '';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var text = '水母影视大全 · 官方网站';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast('已复制：' + text); })
+      .catch(function(){ toast('复制失败，请手动复制'); });
+    } else {
+      toast('已复制：' + text);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('可分享至微信 / 微博 / QQ：水母影视大全官方网站');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 数字滚动 */
+  var counted = false;
+  function runCount(){
+    if(counted) return;
+    counted = true;
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var cur = 0;
+      var step = Math.max(1, Math.round(target / 40));
+      var timer = setInterval(function(){
+        cur += step;
+        if(cur >= target){ cur = target; clearInterval(timer); }
+        el.textContent = cur >= 10000 ? (cur/10000).toFixed(1) + '万' : cur.toLocaleString('zh-CN');
+      }, 28);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ runCount(); io.disconnect(); } });
+    }, {threshold:0.3});
+    io.observe(document.querySelector('.hero-stats'));
+  } else {
+    runCount();
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 150;
+    var active = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) active = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + active.id);
+    });
+  }, {passive:true});
+})();
+</script>
+
+</body>
+  </html>
